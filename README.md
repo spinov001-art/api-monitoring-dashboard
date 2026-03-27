@@ -50,6 +50,16 @@ python monitor.py --urls "https://api.stripe.com/v1/health,https://api.github.co
 
 I build monitoring systems for production APIs. **Email: Spinov001@gmail.com**
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
+
 ## License
 
 MIT
